@@ -6,10 +6,24 @@ import 'lenis/dist/lenis.css'
 
 gsap.registerPlugin(ScrollTrigger)
 
+function isTouchDevice() {
+  if (typeof window === 'undefined') return false
+  return (
+    window.matchMedia('(pointer: coarse)').matches ||
+    window.matchMedia('(max-width: 768px)').matches
+  )
+}
+
+/**
+ * Lenis solo en desktop. En móvil el scroll nativo es más fluido
+ * para el scrubbing del video.
+ */
 export function useLenis() {
   useEffect(() => {
+    if (isTouchDevice()) return undefined
+
     const lenis = new Lenis({
-      duration: 1.15,
+      duration: 1.05,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
     })

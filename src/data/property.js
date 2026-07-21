@@ -23,7 +23,7 @@ import habitacion21 from '../assets/imagenes/habitacion_2_1.webp'
 import habitacion22 from '../assets/imagenes/habitacion_2_2.webp'
 import habitacion3 from '../assets/imagenes/habitacion_3.webp'
 import bano2 from '../assets/imagenes/bano_2.webp'
-import tourVideo from '../assets/video/video.mov'
+import tourVideo from '../assets/video/video.mp4'
 
 /**
  * Datos locales del Apartamento Lombardía.
