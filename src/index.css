@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  html,
+  body,
+  #root {
+    @apply min-h-full w-full;
+  }
+
+  body {
+    @apply bg-mist font-sans text-ink antialiased;
+  }
+
+  *:focus-visible {
+    @apply outline-2 outline-offset-2 outline-ink;
+  }
+}
+
+@layer components {
+  .section-label {
+    @apply font-sans text-[11px] font-medium uppercase tracking-[0.22em] text-soft;
+  }
+}
