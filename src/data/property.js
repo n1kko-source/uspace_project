@@ -37,7 +37,7 @@ export const property = {
   description:
     'Apartamento en tercer piso con 4 habitaciones, 3 baños, 2 parqueaderos, bodega y habitación en el primer piso. Amplios espacios luminosos en Conjunto Cerrado Lombardía.',
   address: 'AV Universitaria #42A-60, Conjunto Cerrado Lombardía',
-  area_sqm: 162.58,
+  area_sqm: 182.35,
   bedrooms: 4,
   bathrooms: 3,
   price: 650_000_000,
@@ -49,7 +49,7 @@ export const property = {
     'Bodega',
     'Habitación en primer piso',
     'Tercer piso',
-    '162,58 m²',
+    '182,35 m²',
     'Conjunto cerrado',
   ],
   contact_phone: '3112952757',
