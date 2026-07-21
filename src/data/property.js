@@ -24,6 +24,7 @@ import habitacion22 from '../assets/imagenes/habitacion_2_2.webp'
 import habitacion3 from '../assets/imagenes/habitacion_3.webp'
 import bano2 from '../assets/imagenes/bano_2.webp'
 import tourVideo from '../assets/video/video.mp4'
+import tourVideoMobile from '../assets/video/video-mobile.mp4'
 
 /**
  * Datos locales del Apartamento Lombardía.
@@ -62,6 +63,8 @@ export const video = {
   id: 'local-video-1',
   property_id: property.id,
   video_url: tourVideo,
+  /** Versión ligera para móvil (más keyframes = scrubbing fluido) */
+  video_url_mobile: tourVideoMobile,
   poster_url: heroImage,
   duration_sec: null,
   orientation: 'vertical',

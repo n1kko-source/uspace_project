@@ -45,9 +45,10 @@ export default function ScrollTour({ video, markers = [] }) {
   const [progress, setProgress] = useState(0)
   const [ready, setReady] = useState(false)
   const [error, setError] = useState(null)
-  const [touch, setTouch] = useState(false)
+  const [touch] = useState(() => isTouchDevice())
 
-  const src = video?.video_url
+  const src =
+    touch && video?.video_url_mobile ? video.video_url_mobile : video?.video_url
   const poster = video?.poster_url
   const orientation = video?.orientation || 'vertical'
 
@@ -75,10 +76,6 @@ export default function ScrollTour({ video, markers = [] }) {
       : touch
         ? 240
         : 340
-
-  useEffect(() => {
-    setTouch(isTouchDevice())
-  }, [])
 
   useEffect(() => {
     const el = videoRef.current
