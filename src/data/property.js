@@ -40,7 +40,7 @@ export const property = {
   area_sqm: 182.35,
   bedrooms: 4,
   bathrooms: 3,
-  price: 690_000_000,
+  price: 750_000_000,
   currency: 'COP',
   features: [
     '4 habitaciones',
@@ -52,7 +52,6 @@ export const property = {
     '182,35 m²',
     'Conjunto cerrado',
   ],
-  contact_phone: '3112952757',
   contact_email: '',
 }
 
