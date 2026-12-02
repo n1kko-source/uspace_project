@@ -40,7 +40,7 @@ export const property = {
   area_sqm: 182.35,
   bedrooms: 4,
   bathrooms: 3,
-  price: 750_000_000,
+  price: 850_000_000,
   currency: 'COP',
   features: [
     '4 habitaciones',
