@@ -51,8 +51,11 @@ export default function PropertyPanel({ property, isOpen, onClose }) {
             <p className="mt-1 text-sm text-muted">{property.address}</p>
           )}
 
-          <p className="mt-4 text-2xl font-bold text-accent">
-            {formatPrice(property.price, property.currency)}
+          <p className="mt-4 flex flex-wrap items-baseline gap-x-2 text-2xl font-bold text-accent">
+            <span>{formatPrice(property.price, property.currency)}</span>
+            {property.price != null && property.price_negotiable ? (
+              <span className="text-base font-medium">negociables</span>
+            ) : null}
           </p>
 
           <dl className="mt-6 grid grid-cols-3 gap-3">

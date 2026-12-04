@@ -84,8 +84,11 @@ export default function Hero({ property, heroImage }) {
             {property?.description}
           </p>
 
-          <p className="hero-fade mt-6 font-display text-3xl font-semibold text-ink md:text-4xl">
-            {formatPrice(property?.price, property?.currency)}
+          <p className="hero-fade mt-6 flex flex-wrap items-baseline gap-x-2 font-display text-3xl font-semibold text-ink md:text-4xl">
+            <span>{formatPrice(property?.price, property?.currency)}</span>
+            {property?.price != null && property?.price_negotiable ? (
+              <span className="text-lg font-medium text-ink/65 md:text-xl">negociables</span>
+            ) : null}
           </p>
 
           <div className="hero-fade mt-6 flex flex-wrap gap-2">

@@ -81,8 +81,11 @@ export default function PropertyInfo({ property }) {
           </div>
 
           <div>
-            <p className="info-reveal font-display text-4xl font-bold text-ink md:text-5xl">
-              {formatPrice(property.price, property.currency)}
+            <p className="info-reveal flex flex-wrap items-baseline gap-x-2 font-display text-4xl font-bold text-ink md:text-5xl">
+              <span>{formatPrice(property.price, property.currency)}</span>
+              {property.price != null && property.price_negotiable ? (
+                <span className="text-xl font-medium text-ink/65 md:text-2xl">negociables</span>
+              ) : null}
             </p>
 
             <dl className="info-reveal mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4">
